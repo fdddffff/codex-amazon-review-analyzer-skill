@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amazon Review Analyzer"
+  short_description: "Analyze Amazon written reviews in negative or full VOC mode"
+  default_prompt: "Use Amazon Review Analyzer to analyze an Amazon ASIN's written reviews, choose negative or full-review mode, distinguish ratings from reviews, and generate a local HTML insight report with themes and business actions."
